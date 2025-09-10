@@ -3,37 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>One Page E-Commerce</title>
+  <title>FreshMart Grocery</title>
   <style>
     body {
       margin: 0;
       font-family: Arial, sans-serif;
-      background: #f4f4f4;
+      background: #f9f9f9;
       color: #333;
     }
     header {
-      background: #222;
+      background: #2ecc71;
       color: #fff;
       padding: 15px 30px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-    header h1 { margin: 0; font-size: 24px; }
+    header h1 { margin: 0; font-size: 26px; }
     nav a {
       color: #fff;
       text-decoration: none;
       margin-left: 20px;
-      font-size: 16px;
+      font-weight: bold;
     }
     .hero {
-      background: linear-gradient(to right, #4facfe, #00f2fe);
+      background: url('https://images.unsplash.com/photo-1606788075761-4184a68a7a85?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       color: white;
-      padding: 60px 20px;
-      text-align: center;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
     }
-    .hero h2 { font-size: 40px; margin: 0; }
-    .hero p { font-size: 18px; margin-top: 10px; }
+    .hero h2 {
+      font-size: 42px;
+      background: rgba(0,0,0,0.4);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
     .products {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -43,7 +50,7 @@
     .card {
       background: white;
       border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
       text-align: center;
       padding: 20px;
       transition: transform 0.2s;
@@ -55,11 +62,15 @@
       object-fit: cover;
       border-radius: 8px;
     }
-    .card h3 { margin: 15px 0 10px; }
-    .price { color: #27ae60; font-weight: bold; margin: 10px 0; }
+    .card h3 { margin: 15px 0 10px; font-size: 18px; }
+    .price {
+      color: #27ae60;
+      font-weight: bold;
+      margin: 10px 0;
+    }
     .btn {
       display: inline-block;
-      padding: 10px 15px;
+      padding: 8px 14px;
       background: #27ae60;
       color: #fff;
       border-radius: 5px;
@@ -70,7 +81,7 @@
     footer {
       text-align: center;
       padding: 20px;
-      background: #222;
+      background: #2ecc71;
       color: #fff;
       margin-top: 40px;
     }
@@ -79,7 +90,7 @@
 <body>
 
   <header>
-    <h1>ShopEasy</h1>
+    <h1>FreshMart</h1>
     <nav>
       <a href="#">Home</a>
       <a href="#">Products</a>
@@ -88,39 +99,38 @@
   </header>
 
   <section class="hero">
-    <h2>Welcome to ShopEasy</h2>
-    <p>Find the best products at unbeatable prices</p>
+    <h2>Fresh Groceries at Your Doorstep</h2>
   </section>
 
   <section class="products">
     <div class="card">
-      <img src="https://via.placeholder.com/250x150" alt="Product 1">
-      <h3>Product 1</h3>
-      <p class="price">$19.99</p>
+      <img src="https://images.unsplash.com/photo-1604908177076-b39f54e9a9a2?auto=format&fit=crop&w=600&q=80" alt="Apples">
+      <h3>Fresh Apples</h3>
+      <p class="price">₹120 / Kg</p>
       <a href="#" class="btn">Add to Cart</a>
     </div>
     <div class="card">
-      <img src="https://via.placeholder.com/250x150" alt="Product 2">
-      <h3>Product 2</h3>
-      <p class="price">$29.99</p>
+      <img src="https://images.unsplash.com/photo-1617196033957-3df9c0e1fb9b?auto=format&fit=crop&w=600&q=80" alt="Tomatoes">
+      <h3>Organic Tomatoes</h3>
+      <p class="price">₹60 / Kg</p>
       <a href="#" class="btn">Add to Cart</a>
     </div>
     <div class="card">
-      <img src="https://via.placeholder.com/250x150" alt="Product 3">
-      <h3>Product 3</h3>
-      <p class="price">$39.99</p>
+      <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=600&q=80" alt="Bananas">
+      <h3>Bananas</h3>
+      <p class="price">₹50 / Dozen</p>
       <a href="#" class="btn">Add to Cart</a>
     </div>
     <div class="card">
-      <img src="https://via.placeholder.com/250x150" alt="Product 4">
-      <h3>Product 4</h3>
-      <p class="price">$49.99</p>
+      <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=600&q=80" alt="Vegetables">
+      <h3>Mixed Vegetables</h3>
+      <p class="price">₹200 / Basket</p>
       <a href="#" class="btn">Add to Cart</a>
     </div>
   </section>
 
   <footer>
-    <p>&copy; 2025 ShopEasy. All rights reserved.</p>
+    <p>&copy; 2025 FreshMart Grocery | All Rights Reserved</p>
   </footer>
 
 </body>
